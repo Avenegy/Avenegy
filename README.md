@@ -18,8 +18,8 @@ Not a developer. Just someone who builds things and learns along the way.
 ```txt
 Total Time: 17 mins
 
-Rust   14 mins               █████████████████████░░░░   84.60 %
-TOML   2 mins                ████░░░░░░░░░░░░░░░░░░░░░   15.40 %
+Rust   14 mins               █████████████████████▒░░░   84.71 %
+TOML   2 mins                ███▓░░░░░░░░░░░░░░░░░░░░░   15.29 %
 ```
 
 <!--END_SECTION:waka-->
