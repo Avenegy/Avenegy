@@ -16,10 +16,9 @@ Not a developer. Just someone who builds things and learns along the way.
 <!--START_SECTION:waka-->
 
 ```txt
-Total Time: 17 mins
+Total Time: 0 secs
 
-Rust   14 mins               █████████████████████▒░░░   84.71 %
-TOML   2 mins                ███▓░░░░░░░░░░░░░░░░░░░░░   15.29 %
+Rust   0 secs                █████████████████████████   100.00 %
 ```
 
 <!--END_SECTION:waka-->
