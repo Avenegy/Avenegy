@@ -16,9 +16,12 @@ Not a developer. Just someone who builds things and learns along the way.
 <!--START_SECTION:waka-->
 
 ```txt
-Total Time: 0 secs
+Total Time: 1 hr 25 mins
 
-No activity tracked
+Rust             1 hr 14 mins          ██████████████████████░░░   87.80 %
+Markdown         8 mins                ██▓░░░░░░░░░░░░░░░░░░░░░░   10.18 %
+GitIgnore file   1 min                 ▒░░░░░░░░░░░░░░░░░░░░░░░░   01.80 %
+TOML             0 secs                ░░░░░░░░░░░░░░░░░░░░░░░░░   00.22 %
 ```
 
 <!--END_SECTION:waka-->
