@@ -16,14 +16,14 @@ Not a developer. Just someone who builds things and learns along the way.
 <!--START_SECTION:waka-->
 
 ```txt
-Total Time: 5 hrs 3 mins
+Total Time: 7 hrs 19 mins
 
-Rust             4 hrs 44 mins         ███████████████████████▒░   93.79 %
-Markdown         11 mins               █░░░░░░░░░░░░░░░░░░░░░░░░   03.75 %
-TOML             4 mins                ▒░░░░░░░░░░░░░░░░░░░░░░░░   01.62 %
-GitIgnore file   1 min                 ░░░░░░░░░░░░░░░░░░░░░░░░░   00.52 %
-Text             0 secs                ░░░░░░░░░░░░░░░░░░░░░░░░░   00.22 %
-JSON             0 secs                ░░░░░░░░░░░░░░░░░░░░░░░░░   00.10 %
+Rust             6 hrs 59 mins         ████████████████████████░   95.42 %
+TOML             12 mins               ▓░░░░░░░░░░░░░░░░░░░░░░░░   02.79 %
+Image (svg)      4 mins                ▒░░░░░░░░░░░░░░░░░░░░░░░░   00.94 %
+Markdown         2 mins                ░░░░░░░░░░░░░░░░░░░░░░░░░   00.62 %
+Text             0 secs                ░░░░░░░░░░░░░░░░░░░░░░░░░   00.15 %
+JSON             0 secs                ░░░░░░░░░░░░░░░░░░░░░░░░░   00.07 %
 ```
 
 <!--END_SECTION:waka-->
